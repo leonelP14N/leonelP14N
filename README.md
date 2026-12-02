@@ -22,8 +22,8 @@
 ---
 
 ### 🧠 About Me
-- 🔭 I’m currently working on **JOBIA**  
-- 🌱 I’m learning **Data Analysis** and **Java**  
+- 🔭 I’m currently working on **JOBAI** lINK: www.jobai.co.ao 
+- 🌱 I’m learning **Data Analysis**
 - 👯 I collaborate on projects with **UMOSI**  
 - 💬 Ask me about **Python, Django, and APIs**  
 - 📫 Reach me at: **africa.terminal@gmail.com**
@@ -118,8 +118,8 @@
 <h3 align="center">Um desenvolvedor backend apaixonado por tecnologia, de Angola</h3>
 
 ### 🧠 Sobre mim
-- 🔭 Actualmente a trabalhar no projeto **JOBIA**  
-- 🌱 A aprender **Análise de Dados** e **Java**  
+- 🔭 Actualmente a trabalhar no projeto **JOBAI** Link: www.jobai.co.ao
+- 🌱 A aprender **Análise de Dados**
 - 👯 Colaboro em projetos da **UMOSI**  
 - 💬 Podes falar comigo sobre **Python, Django e APIs**  
 - 📫 Contacto: **africa.terminal@gmail.com**
